@@ -46,8 +46,8 @@ const localePath = useLocalePath();
 const GUIDE = {
 	id: {
 		crumb: "Panduan Anti-Phishing",
-		seoTitle: "Cara Mencegah Phishing Kripto & Wallet Drainer (MetaMask, Permit2) | Halt",
-		seoDesc: "Panduan lengkap mengenali situs phishing kripto, modus wallet drainer (unlimited approve, Permit2, eth_sign, Seaport), dan cara melindungi aset di MetaMask, Rabby, dan OKX Wallet.",
+		seoTitle: "Cara Mencegah Phishing Kripto & Wallet Drainer | Halt",
+		seoDesc: "Panduan mengenali situs phishing kripto, modus wallet drainer (unlimited approve, Permit2, eth_sign), dan cara melindungi MetaMask & Rabby.",
 		h1: "Cara Mencegah Phishing Kripto & Wallet Drainer di Browser",
 		intro: "Sebagian besar kehilangan aset kripto di Indonesia bukan karena jaringan blockchain diretas, melainkan karena situs tiruan (phishing) dan tanda tangan wallet drainer yang terlihat seperti klaim airdrop biasa.",
 		sections: [
@@ -91,8 +91,8 @@ const GUIDE = {
 	},
 	en: {
 		crumb: "Anti-Phishing Guide",
-		seoTitle: "How to Stop Crypto Phishing & Wallet Drainers (MetaMask, Permit2) | Halt",
-		seoDesc: "Learn how crypto phishing sites and wallet drainers work — unlimited ERC-20 approvals, Permit2, Seaport zero-price listings, and eth_sign — and how to protect MetaMask, Rabby, and OKX Wallet.",
+		seoTitle: "How to Stop Crypto Phishing & Wallet Drainers | Halt",
+		seoDesc: "Learn how crypto phishing sites and wallet drainers (unlimited approvals, Permit2, Seaport, eth_sign) work and how to protect MetaMask & Rabby.",
 		h1: "How to Stop Crypto Phishing & Wallet Drainers in Your Browser",
 		intro: "Most crypto thefts do not come from broken blockchains. They happen when lookalike phishing sites trick wallet users into signing drainer payloads that look like routine airdrop claims or wallet verifications.",
 		sections: [
